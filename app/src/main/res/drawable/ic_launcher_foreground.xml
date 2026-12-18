@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Comic page card -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M31,26 L77,26 Q81,26 81,30 L81,78 Q81,82 77,82 L31,82 Q27,82 27,78 L27,30 Q27,26 31,26 Z" />
+    <!-- Top comic panel (coral accent) -->
+    <path
+        android:fillColor="#FFFF6B4A"
+        android:pathData="M33,32 L75,32 L75,50 L33,50 Z" />
+    <!-- Bottom-left comic panel (indigo) -->
+    <path
+        android:fillColor="#FF4F46E5"
+        android:pathData="M33,54 L52,54 L52,76 L33,76 Z" />
+    <!-- Bottom-right comic panel (amber) -->
+    <path
+        android:fillColor="#FFFFB74D"
+        android:pathData="M56,54 L75,54 L75,76 L56,76 Z" />
+</vector>
